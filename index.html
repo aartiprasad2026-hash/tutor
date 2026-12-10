@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tutor.com</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="outer">
+
+        <!-- navigation bar -->
+        <div id="navigation">
+            <nav id="topNavbar">
+
+                <!-- Three-Dots Icon Button (Hidden on desktop) -->
+                <!-- <button class="dots-btn" id="dotsBtn" aria-label="Menu">&vellip;</button> -->
+                <a href="#topNavbar" id="navLink">
+                    <div class="center flex_20">
+                        <div id="logoBox" class="center">
+                            <i> t </i>
+                        </div>
+                        <div class="logoName">tutor</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Links (Also acts as the mobile dropdown) -->
+                <ul id="navLinks" class="center">
+                    <li><a href="#home" class="menu">Explore</a></li>
+                    <li><a href="#services" class="menu">Subscribe</a></li>
+                    <li><a href="#about" class="menu">Teach on tutor</a></li>
+                    <li><a href="#contact" class="menu">My learning</a></li>
+                </ul>
+
+                <!-- search box -->
+                <div id="search" class="flex_20 center">
+                    <a href="0" id="searchLogo" class="center">&#x1F50D;&#xFE0E;</a>
+                    <input type="text" id="searchBox" class="center" name="search item"
+                        placeholder="Search for anything">
+                </div>
+
+                <div id="iconBox" class="flex_20">
+                    <a href="0" class="icon center"> &#9825;</a>
+                    <a href="0" class="icon center"> &#128276;&#xFE0E;</a>
+
+                    <!-- sign up button -->
+                    <div id="buttonCover" class="flex_20">
+                        <div class="signButton">
+                            <a href="" class="center button" id="signUp">Sign Up</a>
+                        </div>
+
+                        <div class="signButton">
+                            <a href="" class="center button" id="signIn">Sign In</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- bottom navigation bar -->
+            <nav class="bottomNavbar center">
+                <ul class="subNavLinks center">
+                    <li><a href="" class="menu">IT &amp; Software</a></li>
+                    <li><a href="" class="menu">Science</a></li>
+                    <li><a href="" class="menu">Medical</a></li>
+                    <li><a href="" class="menu">Health &amp; Fitness</a></li>
+                    <li><a href="" class="menu">Business</a></li>
+                    <li><a href="" class="menu">Finance &amp; Accounts</a></li>
+                    <li><a href="" class="menu">Design</a></li>
+                    <li><a href="" class="menu">Marketing</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- horizontal scroll heading -->
+        <div class="topHeading">
+            Trending Courses
+        </div>
+
+        <!-- horizontal scroll cards -->
+        <div id="outerScroll">
+            <button class="nav-btn prev-btn" onclick="scrollCards(-1)">&#10094;</button>
+
+            <div class="scroll-container" id="cardContainer">
+                <a href="0" class="card">
+                    <img src="./pictures/machine learning and ai.jpg" class="scrollImages"
+                        alt="Machine Learning and AI">
+                </a>
+                <a href="0" class="card">
+                    <img src="./pictures/java bootcamp.jpg" class="scrollImages" alt="Java Bootcamp">
+                </a>
+                <a href="0" class="card">
+                    <img src="./pictures/human body fundamentals.jpg" class="scrollImages"
+                        alt="Human Body Fundamentals">
+                </a>
+                <a href="0" class="card">
+                    <img src="./pictures/human pyscology.jpg" class="scrollImages" alt="Human Psychology">
+                </a>
+                <a href="0" class="card">
+                    <img src="./pictures/finance.jpg" class="scrollImages" alt="Finance">
+                </a>
+                <a href="0" class="card">
+                    <img src="./pictures/financial market.jpg" class="scrollImages" alt="Financial Market">
+                </a>
+            </div>
+
+            <button class="nav-btn next-btn" onclick="scrollCards(1)">&#10095;</button>
+        </div>
+
+        <!-- why choose our website portion -->
+        <div class="center centerHeading">
+            Why Choose Us !
+        </div>
+
+        <div id="cover">
+            <div class="chooseIcon">
+                <div class="chooseHeading">4.5 &#9734; Rating</div>
+                <div class="chooseSubHeading">
+                    Trusted by Learners
+                </div>
+                <div class="chooseText">
+                    See how students rate our courses and tutoring sessions. Real feedback and verified ratings help
+                    you choose the right path with confidence.
+                </div>
+            </div>
+
+            <div class="chooseIcon">
+                <div class="chooseHeading"> &#128218; Quality Material</div>
+                <div class="chooseSubHeading">
+                    Structured, Up-to-Date Resources
+                </div>
+                <div class="chooseText">
+                    Learn faster with well-organized notes, practice exercises, and clear study guides designed to
+                    simplify complex topics step by step.
+                </div>
+            </div>
+
+            <div class="chooseIcon">
+                <div class="chooseHeading">
+                    &#x1F393; Skilled Instructor
+                </div>
+                <div class="chooseSubHeading">
+                    Learn from Subject Experts
+                </div>
+                <div class="chooseText">
+                    Get guidance from experienced educators and industry professionals who break down tough concepts
+                    into easy, practical lessons.
+                </div>
+            </div>
+        </div>
+
+        <!-- most Searched Section -->
+        <div class="heading">
+            Most Searched Courses
+            <a href="0" class="viewMore">View more</a>
+        </div>
+
+        <!-- course box design -->
+        <div class="rowCover">
+            <div class="courseBox">
+                <a href="0" id="webDevelopment">
+                    <div class="courseImageBox">
+                        <img src="./pictures/web development 2.0.png" class="courseImage" alt="Web Development">
+                    </div>
+                    <div class="courseDesc">
+                        <div class="discHeading noUnderline">Web Development</div>
+                        <div class="discSubHeading noUnderline">by Andrew</div>
+                        <div class="tagBoxes">
+                            <div class="bestSeller noUnderline">Bestseller</div>
+                            <div class="starRaiting noUnderline">4.8 &#9734;</div>
+                            <div class="no_raiting noUnderline">48,000 Ratings</div>
+                        </div>
+                        <div class="price">
+                            <div class="discountPrice noUnderline">&#8377; 560.00</div>
+                            <div class="sellingPrice noUnderline"><del>&#8377; 899.00</del></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="courseBox">
+                <a href="0">
+                    <div class="courseImageBox">
+                        <img src="./pictures/dsa.jpg" class="courseImage" alt="Data Structure And Algorithm">
+                    </div>
+                    <div class="courseDesc">
+                        <div class="discHeading noUnderline">Data Structure And Algorithm</div>
+                        <div class="discSubHeading noUnderline">by Ema</div>
+                        <div class="tagBoxes">
+                            <div class="bestSeller noUnderline">Bestseller</div>
+                            <div class="starRaiting noUnderline">4.9 &#9734;</div>
+                            <div class="no_raiting noUnderline">50,000 Ratings</div>
+                        </div>
+                        <div class="price">
+                            <div class="discountPrice noUnderline">&#8377; 799.00</div>
+                            <div class="sellingPrice noUnderline"><del>&#8377; 3000.00</del></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="courseBox">
+                <a href="0">
+                    <div class="courseImageBox">
+                        <img src="./pictures/Human Nervous System Course Poster.png" class="courseImage"
+                            alt="Human Nervous System">
+                    </div>
+                    <div class="courseDesc">
+                        <div class="discHeading noUnderline">Human Nervous System</div>
+                        <div class="discSubHeading noUnderline">by Dr. Anjali</div>
+                        <div class="tagBoxes">
+                            <div class="bestSeller noUnderline">Bestseller</div>
+                            <div class="starRaiting noUnderline">4.9 &#9734;</div>
+                            <div class="no_raiting noUnderline">150,000 Ratings</div>
+                        </div>
+                        <div class="price">
+                            <div class="discountPrice noUnderline">&#8377; 599.00</div>
+                            <div class="sellingPrice noUnderline"><del>&#8377; 3000.00</del></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="courseBox">
+                <a href="0">
+                    <div class="courseImageBox">
+                        <img src="./pictures/Digital Marketing Course Promotion.png" class="courseImage"
+                            alt="Digital Marketing">
+                    </div>
+                    <div class="courseDesc">
+                        <div class="discHeading noUnderline">Digital Marketing</div>
+                        <div class="discSubHeading noUnderline">by Parv</div>
+                        <div class="tagBoxes">
+                            <div class="bestSeller noUnderline">Bestseller</div>
+                            <div class="starRaiting noUnderline">4.5 &#9734;</div>
+                            <div class="no_raiting noUnderline">10,000 Ratings</div>
+                        </div>
+                        <div class="price">
+                            <div class="discountPrice noUnderline">&#8377; 699.00</div>
+                            <div class="sellingPrice noUnderline"><del>&#8377; 3990.00</del></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- learners comment page -->
+
+        <!-- Learner Stories Section -->
+        <section class="storiesSection">
+            <h2 class="storiesHeading">Join others transforming their lives through learning</h2>
+
+            <div class="storiesWrapper">
+                <div class="storiesTrack" id="storiesTrack">
+                    <article class="storyCard">
+                        <div class="quoteMark">&ldquo;&rdquo;</div>
+                        <p class="storyQuote">
+                            "Completing the Web Development course on Tutor was a wonderful experience! The course
+                            helped me improve my technical skills, gain practical knowledge, and build confidence for my
+                            career.
+
+                            The best part was the flexibility to learn at my own pace. It really helps in my daily life
+                            because I can balance my learning with work and personal responsibilities without feeling
+                            stressed.
+
+                            The practical projects and easy-to-understand lessons helped me prepare for real-world
+                            opportunities. I'm truly thankful to Tutor for supporting my learning journey and career
+                            growth!"
+                        </p>
+                        <div class="storyAuthorRow">
+                            <img src="./pictures/girl image.png" alt="a girl image " class="storyAvatar">
+                            <div>
+                                <div class="storyAuthorName">Sneha Sharma</div>
+                                <div class="storyAuthorRole">Web developer</div>
+                            </div>
+                        </div>
+                        <a href="#webDevelopment" class="storyLink">View Web development courses &rsaquo;</a>
+                    </article>
+
+                    <article class="storyCard">
+                        <div class="quoteMark">&ldquo;&rdquo;</div>
+                        <p class="storyQuote">
+                            "Recently, I completed the Data Scientist course on Tutor, and it has been a life-changing
+                            experience for my career. The course helped me develop strong technical skills in Python,
+                            SQL, Machine Learning, and Data Analytics through practical projects.
+
+                            What I loved most was the flexibility to learn at my own pace. It really helps in my daily
+                            life because I can manage my studies, work, and personal responsibilities without any
+                            pressure.
+
+                            The industry-focused curriculum and hands-on projects helped me gain confidence and prepare
+                            for job interviews. I'm proud to share that this course helped me crack a great job
+                            opportunity at a top MNC!
+
+                            Thank you, Tutor, for helping me turn my career goals into reality!"
+                        </p>
+                        <div class="storyAuthorRow">
+                            <img src="./pictures/boy image.png" alt="A boy image" class="storyAvatar">
+                            <div>
+                                <div class="storyAuthorName">Rohit Verma</div>
+                                <div class="storyAuthorRole">Data Scientist</div>
+                            </div>
+                        </div>
+                        <a href="#dataScience" class="storyLink">View this Data Scientist course &rsaquo;</a>
+                    </article>
+
+                    <article class="storyCard">
+                        <div class="quoteMark">&ldquo;&rdquo;</div>
+                        <p class="storyQuote">
+                            "Recently, I completed the Healthy Life course on Tutor, and it has truly changed my life!
+
+                            Before joining this course, I often struggled to maintain a healthy daily routine. Through
+                            Tutor, I learned about balanced nutrition, regular exercise, stress management, proper
+                            sleep, and mental wellness.
+
+                            What I loved most was the flexibility to learn at my own pace. It really helps in my daily
+                            life because I can watch lessons whenever I have free time and gradually follow healthy
+                            habits without feeling pressured.
+
+                            This course has made a wonderful difference in my life. I now feel more energetic,
+                            confident, positive, and conscious about my health. I have learned that even small lifestyle
+                            changes can make a big difference.
+
+                            Thank you, Tutor, for helping me make my health a priority!"
+                        </p>
+                        <div class="storyAuthorRow">
+                            <img src="./pictures/lady image.png" alt="William A. Wachlin" class="storyAvatar">
+                            <div>
+                                <div class="storyAuthorName">Savita Mehra</div>
+                                <div class="storyAuthorRole">Healthy Life Learner</div>
+                            </div>
+                        </div>
+                        <a href="#healtyLifestyle" class="storyLink">View Healthy lifestyle course &rsaquo;</a>
+                    </article>
+                </div>
+            </div>
+
+            <a href="0" class="viewAllStories">View all stories &rsaquo;</a>
+
+            <!-- Certification Banner -->
+            <div class="certBanner">
+                <div class="certLeft">
+                    <h3 class="certTitle">Get certified and get ahead in your career</h3>
+                    <p class="certDesc">
+                        Prep for certifications with comprehensive courses, practice tests, and special offers on exam
+                        vouchers.
+                    </p>
+                    <a href="0" class="certLink">Explore certifications and vouchers &rsaquo;</a>
+                </div>
+
+                <div class="certCardsGrid">
+                    <a href="0" class="certCard">
+                        <div class="certImgBox">
+                            <img src="./pictures/CompTIA image.png" alt="CompTIA" class="certImg">
+                        </div>
+                        <div class="certCardTitle">CompTIA</div>
+                        <div class="certCardSub">Cloud, Networking, Cybersecurity</div>
+                    </a>
+
+                    <a href="0" class="certCard">
+                        <div class="certImgBox">
+                            <img src="./pictures/AWS image.png" alt="AWS" class="certImg">
+                        </div>
+                        <div class="certCardTitle">AWS</div>
+                        <div class="certCardSub">Cloud, AI, Coding, Networking</div>
+                    </a>
+
+                    <a href="0" class="certCard">
+                        <div class="certImgBox">
+                            <img src="./pictures/PMI image.png" alt="PMI" class="certImg">
+                        </div>
+                        <div class="certCardTitle">PMI</div>
+                        <div class="certCardSub">Project &amp; Program Management</div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- tutor Suggestion Section -->
+        <div class="heading">
+            Skills to Transform Your Career and Life
+            <a href="0" class="viewMore">View more</a>
+        </div>
+
+        <!-- course box design -->
+        <div class="rowCover">
+            <div class="courseBox">
+                <a href="0">
+                    <div class="courseImageBox">
+                        <img src="./pictures/English Speaking Course.png" class="courseImage"
+                            alt="English Speaking Course">
+                    </div>
+                    <div class="courseDesc">
+                        <div class="discHeading noUnderline">English Speaking Course</div>
+                        <div class="discSubHeading noUnderline">by Angela</div>
+                        <div class="tagBoxes">
+                            <div class="bestSeller noUnderline">Bestseller</div>
+                            <div class="starRaiting noUnderline">4.8 &#9734;</div>
+                            <div class="no_raiting noUnderline">48,000 Ratings</div>
+                        </div>
+                        <div class="price">
+                            <div class="discountPrice noUnderline">&#8377; 560.00</div>
+                            <div class="sellingPrice noUnderline"><del>&#8377; 899.00</del></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="courseBox">
+                <a href="0">
+                    <div class="courseImageBox" id="dataScience">
+                        <img src="./pictures/Data Science Course Banner.png" class="courseImage"
+                            alt="Digital Marketing">
+                    </div>
+                    <div class="courseDesc">
+                        <div class="discHeading noUnderline">Data Science</div>
+                        <div class="discSubHeading noUnderline">by Shanaya</div>
+                        <div class="tagBoxes">
+                            <div class="bestSeller noUnderline">Bestseller</div>
+                            <div class="starRaiting noUnderline">4.9 &#9734;</div>
+                            <div class="no_raiting noUnderline">50,000 Ratings</div>
+                        </div>
+                        <div class="price">
+                            <div class="discountPrice noUnderline">&#8377; 799.00</div>
+                            <div class="sellingPrice noUnderline"><del>&#8377; 3000.00</del></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="courseBox">
+                <a href="0">
+                    <div class="courseImageBox" id="healthyLifestyle">
+                        <img src="./pictures/Healthy Life Course Banner.png" class="courseImage"
+                            alt="Healthy Lifestyle">
+                    </div>
+                    <div class="courseDesc">
+                        <div class="discHeading noUnderline">Healthy Lifestyle</div>
+                        <div class="discSubHeading noUnderline">by Dr. Pooja</div>
+                        <div class="tagBoxes">
+                            <div class="bestSeller noUnderline">Bestseller</div>
+                            <div class="starRaiting noUnderline">4.9 &#9734;</div>
+                            <div class="no_raiting noUnderline">250,000 Ratings</div>
+                        </div>
+                        <div class="price">
+                            <div class="discountPrice noUnderline">&#8377; 499.00</div>
+                            <div class="sellingPrice noUnderline"><del>&#8377; 3000.00</del></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="courseBox">
+                <a href="0">
+                    <div class="courseImageBox">
+                        <img src="./pictures/Digital Literacy Course Promotion.png" class="courseImage"
+                            alt="Digital Literacy Course">
+                    </div>
+                    <div class="courseDesc">
+                        <div class="discHeading noUnderline">Digital Literacy Course</div>
+                        <div class="discSubHeading noUnderline">by Satyam</div>
+                        <div class="tagBoxes">
+                            <div class="bestSeller noUnderline">Bestseller</div>
+                            <div class="starRaiting noUnderline">4.5 &#9734;</div>
+                            <div class="no_raiting noUnderline">1,00,000 Ratings</div>
+                        </div>
+                        <div class="price">
+                            <div class="discountPrice noUnderline">&#8377; 699.00</div>
+                            <div class="sellingPrice noUnderline"><del>&#8377; 3990.00</del></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div id="gap-between"></div>
+
+        <!-- footer Section -->
+        <div id="footerCover">
+            <div class="footer">
+                <div class="footerHeading">
+                    <div class="footerHeadingName">About</div>
+                    <div class="footerSubHeading">
+                        <a href="0" class="headingDesc">About us</a>
+                        <a href="0" class="headingDesc">Careers</a>
+                        <a href="0" class="headingDesc">Blog</a>
+                        <a href="0" class="headingDesc">Investors</a>
+                    </div>
+                </div>
+                <div class="footerHeading">
+                    <div class="footerHeadingName">Contact us</div>
+                    <div class="footerSubHeading">
+                        <a href="0" class="headingDesc">1234567890</a>
+                        <a href="0" class="headingDesc">9087654321</a>
+                        <a href="0" class="headingDesc">tutor2026@gmail.com</a>
+                        <a href="0" class="headingDesc">tutor247@gmail.com</a>
+                    </div>
+                </div>
+                <div class="footerHeading">
+                    <div class="footerHeadingName">Discover</div>
+                    <div class="footerSubHeading">
+                        <a href="0" class="headingDesc">Get the app</a>
+                        <a href="0" class="headingDesc">Teach on tutor</a>
+                        <a href="0" class="headingDesc">Plans and Pricing</a>
+                        <a href="0" class="headingDesc">Help and Support</a>
+                    </div>
+                </div>
+                <div class="footerHeading">
+                    <div class="footerHeadingName">Legal and Accessibility</div>
+                    <div class="footerSubHeading">
+                        <a href="0" class="headingDesc">Accessibility statement</a>
+                        <a href="0" class="headingDesc">Privacy policy</a>
+                        <a href="0" class="headingDesc">Sitemap</a>
+                        <a href="0" class="headingDesc">Terms</a>
+                    </div>
+                </div>
+            </div>
+
+            <hr id="white">
+
+            <div id="footerBottom" class="center">
+                <a href="#topNavbar" id="navLink">
+                    <div class="center flex_20">
+                        <div id="logoBox" class="center">
+                            <i> t </i>
+                        </div>
+                        <div class="logoName">tutor</div>
+                    </div>
+                </a>
+
+                <a href="" id="copyRight">@copyright2026</a>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

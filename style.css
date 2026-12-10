@@ -1,0 +1,789 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+#outer {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* navbar designing */
+#navigation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+#navLink {
+    text-decoration: none;
+}
+
+#topNavbar {
+    padding: 10px 16px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 0.5px solid rgb(39, 38, 38);
+    background-color: white;
+}
+
+.flex_20 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#logoBox {
+    height: 50px;
+    width: 60px;
+    background-color: #455230;
+    padding: 0.1%;
+    color: white;
+    font-family: Brush Script MT, cursive;
+    font-size: 3rem;
+    border-radius: 10%;
+}
+
+.logoName {
+    font-family: 'Fredoka', sans-serif;
+    color: #455230;
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+#navLinks,
+.subNavLinks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu {
+    text-decoration: none;
+    color: rgb(69, 69, 69);
+    font-family: 'Fredoka', sans-serif;
+    white-space: nowrap;
+}
+
+.menu:hover {
+    color: #74ad42;
+}
+
+#search {
+    border: 1px solid black;
+    height: 40px;
+    flex: 1 1 220px;
+    max-width: 340px;
+    padding: 0 12px;
+    justify-content: flex-start;
+    border-radius: 50px;
+}
+
+#searchLogo {
+    text-decoration: none;
+    color: rgb(61, 60, 60);
+    margin-right: 8px;
+}
+
+#searchBox {
+    height: 100%;
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+#iconBox {
+    flex-wrap: wrap;
+}
+
+.icon {
+    width: 30px;
+    font-size: 25px;
+    text-decoration: none;
+    color: rgb(53, 52, 52);
+}
+
+#buttonCover {
+    align-items: center;
+}
+
+.signButton {
+    height: 40px;
+  
+  
+    font-family: 'Fredoka', sans-serif;
+    display: flex;
+    align-items: center;
+}
+
+#signUp {
+      border-radius: 10px;
+      background-color: #56653e;
+    padding: 6px 14px;
+    white-space: nowrap;
+}
+
+#signIn {
+    border: 1px solid #455230;
+    background-color: white;
+    color: black;
+    padding: 6px 14px;
+    border-radius: 10px;
+    white-space: nowrap;
+}
+
+.button {
+    text-decoration: none;
+    color: white;
+}
+
+/* bottom navigation bar design */
+.bottomNavbar {
+    padding: 8px 16px;
+    background-color: white;
+    min-height: 50px;
+    box-shadow: 0px 4px 12px 0px rgba(65, 64, 64, 0.15);
+}
+
+/* heading css */
+.topHeading {
+    padding-top: 150px;
+    margin: 0 20px 20px 20px;
+    padding-bottom: 10px;
+    font-family: 'Fredoka', sans-serif;
+    color: #455230;
+    font-size: 1.4em;
+    border-bottom: 1px solid gray;
+}
+
+.heading {
+    margin: 20px;
+    margin-top: 40px ;
+    padding-bottom: 10px;
+    font-family: 'Fredoka', sans-serif;
+    color: #455230;
+    font-size: 1.4em;
+    border-bottom: 1px solid gray;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.centerHeading {
+    padding-top: 50px;
+    padding-bottom: 10px;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: bold;
+    font-size: 1.4rem;
+    color: #94a180;
+}
+
+/* view more styling */
+.viewMore {
+    color: rgb(126, 125, 125);
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+/* horizontal card css property */
+#outerScroll {
+    position: relative;
+    margin: 20px 30px;
+}
+
+.scroll-container {
+    background-color: #56653e;
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    gap: 16px;
+    padding: 16px;
+    border: 1px solid #ccc;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* Circular Arrow Buttons */
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.nav-btn:hover {
+    background-color: #ffffff;
+}
+
+.prev-btn {
+    left: 20px;
+}
+
+.next-btn {
+    right: 20px;
+}
+
+.card {
+    flex: 0 0 100%;
+    height: 400px;
+    background-color: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.scrollImages {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* why choose us */
+#cover {
+    margin: 30px 40px;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 24px;
+}
+
+.chooseIcon {
+    display: grid;
+    gap: 10px;
+    align-content: start;
+    flex: 1 1 250px;
+    max-width: 360px;
+}
+
+.chooseHeading {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: bold;
+    color: #455230;
+    font-size: 1.6rem;
+}
+
+.chooseSubHeading {
+    padding-top: 6px;
+    font-family: 'Fredoka', sans-serif;
+    color: rgb(42, 42, 42);
+}
+
+.chooseText {
+    color: rgb(78, 78, 78);
+    line-height: 1.45;
+}
+
+/* course box css */
+.rowCover {
+    margin: 24px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.courseBox {
+    flex: 1 1 260px;
+    max-width: 300px;
+    min-height: 310px;
+    padding-bottom: 12px;
+    background-color: white;
+    box-shadow: 0px 4px 12px 0px rgba(65, 64, 64, 0.15);
+    border: 0.2px solid rgb(215, 214, 214);
+    border-radius: 10px;
+    overflow: hidden;
+     transition: transform 0.25s ease;
+}
+
+.courseBox:hover{
+    transform: scale(1.05);
+}
+
+.courseImageBox {
+    padding: 10px 10px 0 10px;
+}
+
+.courseImage {
+    border-radius: 10px;
+    height: 150px;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+.courseDesc {
+    margin: 12px;
+    display: grid;
+    gap: 10px;
+}
+
+.discHeading {
+    color: black;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: bold;
+}
+
+.discSubHeading {
+    color: grey;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.85em;
+}
+
+.tagBoxes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.bestSeller {
+    font-family: 'Fredoka', sans-serif;
+    background-color: #9b9b8c;
+    padding: 4px 8px;
+    color: white;
+    border-radius: 5px;
+    font-size: 0.8em;
+}
+
+.starRaiting {
+    color: grey;
+    border: 1px solid grey;
+    padding: 2px 6px;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 0.85em;
+}
+
+.no_raiting {
+    color: grey;
+    border: 1px solid grey;
+    text-align: center;
+    border-radius: 5px;
+    padding: 3px 6px;
+    font-size: 0.8em;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.discountPrice {
+    color: black;
+    font-weight: 600;
+}
+
+.sellingPrice {
+    color: grey;
+    font-size: 0.92em;
+}
+
+/* footer design */
+#footerCover {
+    background-color: #9BA685;
+    padding: 32px 24px;
+    width: 100%;
+}
+
+.footer {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.footerHeading {
+    display: grid;
+    align-content: start;
+    gap: 16px;
+    padding: 16px;
+    flex: 1 1 180px;
+}
+
+.footerSubHeading {
+    display: grid;
+    gap: 10px;
+}
+
+#footerBottom {
+    padding-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.footerHeadingName {
+    font-weight: bold;
+    color: rgb(26, 26, 26);
+    font-size: 1.2rem;
+}
+
+.headingDesc {
+    color: rgb(36, 36, 36);
+}
+
+#copyRight {
+    color: rgb(34, 34, 34);
+}
+
+
+
+/* learner review */
+
+/* Learner stories & certification section */
+.storiesSection {
+    padding-top: 80px;
+    margin-bottom: 80px;
+    margin: 40px;
+    font-family: 'Fredoka', sans-serif;
+}
+
+.storiesHeading {
+    
+    margin: 0 0 24px 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #252820;
+}
+
+.storiesWrapper {
+    position: relative;
+}
+
+.storiesTrack {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding-bottom: 6px;
+}
+
+.storiesTrack::-webkit-scrollbar {
+    display: none;
+}
+
+.storyCard {
+    flex: 1 1 300px;
+    min-width: 280px;
+    background-color: #f4f5f2;
+    border: 1px solid #e2e5dc;
+    border-radius: 14px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.quoteMark {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #8f9684;
+    line-height: 1;
+}
+
+.storyQuote {
+    margin: 0;
+    color: #3a3d36;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    flex-grow: 1;
+}
+
+.storyAuthorRow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.storyAvatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.storyAuthorName {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #1f221b;
+}
+
+.storyAuthorRole {
+    font-size: 0.8rem;
+    color: #63685c;
+}
+
+.storyLink {
+    color: #455230;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+
+.storyLink:hover {
+    text-decoration: underline;
+}
+
+.story-arrow {
+    position: absolute;
+    right: -14px;
+    top: 45%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #d4d8cd;
+    background-color: #ffffff;
+    color: #252820;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    z-index: 5;
+}
+
+.viewAllStories {
+    display: inline-block;
+    margin-top: 16px;
+    color: #455230;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.viewAllStories:hover {
+    text-decoration: underline;
+}
+
+#gap-between{
+    height: 50px;
+}
+
+/* Certification banner */
+.certBanner {
+    margin-top: 80px;
+     margin-bottom: 100px;
+    background-color: #23281d;
+    color: #ffffff;
+    border-radius: 16px;
+    padding: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.certLeft {
+    flex: 1 1 260px;
+    max-width: 360px;
+    display: grid;
+    gap: 12px;
+}
+
+.certTitle {
+    margin: 0;
+    font-size: 1.55rem;
+    line-height: 1.25;
+}
+
+.certDesc {
+    margin: 0;
+    color: #cfd5c6;
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+.certLink {
+    color: #c5d99e;
+    font-weight: 600;
+    font-size: 0.92rem;
+    width: fit-content;
+}
+
+.certLink:hover {
+    text-decoration: underline;
+}
+
+.certCardsGrid {
+    flex: 2 1 420px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: flex-end;
+}
+
+.certCard {
+    flex: 1 1 170px;
+    max-width: 220px;
+    background-color: #323929;
+    border-radius: 12px;
+    padding: 12px;
+    display: grid;
+    gap: 8px;
+    align-content: start;
+}
+
+.certCard:hover {
+    background-color: #3d4632;
+}
+
+.certImgBox {
+    width: 100%;
+    height: 105px;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #455230;
+}
+
+.certImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.certCardTitle {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.certCardSub {
+    color: #c5cbbd;
+    font-size: 0.78rem;
+    line-height: 1.35;
+}
+
+
+
+/* Mobile / narrow viewport adjustments */
+@media (max-width: 768px) {
+
+    #navigation{
+        position: static;
+    }
+
+    
+    #topNavbar {
+        gap: 12px;
+        display: flex;
+        justify-content: center;
+        
+    }
+
+    .bottomNavbar{
+        display: none;
+    }
+
+    #search {
+        width: 100%;
+        max-width: 100%;
+        order: 4;
+    }
+
+    .topHeading {
+        padding-top: 20px;
+    }
+
+    #outerScroll {
+        margin: 16px;
+    }
+
+    .card {
+        height: 220px;
+    }
+
+    .nav-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 15px;
+    }
+
+    #cover {
+        margin: 20px 16px;
+        padding: 10px;
+        
+    }
+
+    .chooseIcon{
+text-align: center;
+    }
+
+    .rowCover {
+        margin: 16px;
+    }
+
+    .courseBox {
+        max-width: 100%;
+    }
+
+    .storiesSection {
+        margin: 24px 16px;
+    }
+
+    .story-arrow {
+        right: 6px;
+    }
+
+    .certBanner {
+        padding: 20px;
+    }
+
+    .certCardsGrid {
+        justify-content: stretch;
+    }
+
+    .certCard {
+        max-width: 100%;
+    }
+}
